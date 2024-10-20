@@ -1,6 +1,6 @@
 # Обновление списка доступных ipk пакетов
 
-Откройте WEB-панель для управления OpenWrt и перейдите на страничку **System / Software** и нажмите кнопку **"Update Lists..."**.
+Откройте WEB-панель для управления OpenWrt и перейдите на страничку **System / Software** и нажмите кнопку **"Update Lists..."**.
 
 ![image](https://github.com/user-attachments/assets/68a8f6ff-5e72-4523-af8b-70f89fa28fba)
 
