@@ -30,7 +30,7 @@
 
 и скачайте от туда ZIP‑архив для требуемой архитектуры процессора.
 
-![image](https://github.com/user-attachments/assets/81ae45eb-4b50-46bd-b5aa-b95f08bf955a)
+![image](https://github.com/user-attachments/assets/a7cafb0c-c259-4b6f-aa54-d8790f887395)
 
 Распакуйте содержимое скаченного ZIP‑архива в любую папку.
 
