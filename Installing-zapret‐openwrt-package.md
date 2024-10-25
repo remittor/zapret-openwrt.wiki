@@ -64,7 +64,7 @@
 
 После установки этого luci‑пакета нажмите в основном меню OpenWrt раздел **Logout** и заново залогиньтесь. После этого в меню **Services** появится раздел **Zapret**:
 
-![image](https://github.com/user-attachments/assets/5d159773-b3ac-4394-b680-ab1a7d99b287)
+![image](https://github.com/user-attachments/assets/8fe20d08-01cd-4ea2-aeab-2c62cf25af69)
 
 **Примечание:** После редактирования настроек zapret'а следует нажать кнопку **Restart** (эта кнопка находится на закладке **Services / Zapret / Service**). Только после этого действия применятся новые настройки. Это такая особенность!
 
