@@ -29,15 +29,15 @@
 
 Для установки **zapret** (первая версия) введите в окно терминала такую команду:
 ```
-curl -fsSL https://raw.githubusercontent.com/remittor/zapret-openwrt/zap1/zapret/update-pkg.sh -o /tmp/zap.sh && sh /tmp/zap.sh -u 1
+curl -fsSL https://raw.githubusercontent.com/remittor/zapret-openwrt/zap1/zapret/update-pkg.sh -o /tmp/zap.sh && sh /tmp/zap.sh -u 1   
 ```
 
 Для установки **zapret2** введите в окно терминала такую команду:
 ```
-curl -fsSL https://raw.githubusercontent.com/remittor/zapret-openwrt/zap1/zapret/update-pkg.sh -o /tmp/zap.sh && sh /tmp/zap.sh -u 2
+curl -fsSL https://raw.githubusercontent.com/remittor/zapret-openwrt/zap1/zapret/update-pkg.sh -o /tmp/zap.sh && sh /tmp/zap.sh -u 2   
 ```
 
-После окончания установки нажмите в основном меню OpenWrt раздел **"Log Out"** и заново залогиньтесь. После этого в меню **Services** появится раздел **Zapret**.
+После окончания установки нажмите в основном меню OpenWrt раздел **"Log Out"** и заново залогиньтесь. После этого в меню **Services** появится раздел **Zapret** (либо **Zapret2**).
 
 **Примечание:** После редактирования настроек **zapret**'а следует нажать кнопку **Restart** (или **Start**). Только после этого действия применятся новые настройки. Учтите эту особенность работы!
 
